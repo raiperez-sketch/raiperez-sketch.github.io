@@ -10,6 +10,7 @@
   --color-texto-suave: #475569;
   --color-borde: #cbd5e1;
   --fuente-principal: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --fuente-destacada: "Merriweather", Georgia, serif;
 }
 
 * {
@@ -218,8 +219,9 @@ section[id], main[id] {
 }
 
 .hero h1 {
-  font-size: clamp(2rem, 4vw, 3rem);
-  line-height: 1.15;
+  font-family: var(--fuente-destacada);
+  font-size: clamp(1.9rem, 3.8vw, 2.8rem);
+  line-height: 1.2;
   margin-bottom: 1rem;
   color: var(--color-texto);
 }
@@ -270,11 +272,39 @@ section[id], main[id] {
   box-shadow: 8px 10px 0 #bbf7d0;
 }
 
-.foto {
+.icono-postal {
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: cover;
   border-radius: 1rem 0.5rem 1rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem;
+  gap: 0.5rem;
+}
+
+.fila-iconos {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.icono-grande {
+  font-size: 72px !important;
+}
+
+.titulo-postal {
+  font-weight: 800;
+  font-size: 1.35rem;
+  margin-bottom: 0.25rem !important;
+}
+
+.subtitulo-postal {
+  font-size: 0.95rem !important;
+  margin-bottom: 0 !important;
 }
 
 .postal figcaption {
@@ -416,12 +446,22 @@ section[id], main[id] {
   aspect-ratio: 4 / 3;
   overflow: hidden;
   background-color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  text-align: center;
 }
 
-.contenedor-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.icono-tarjeta {
+  font-size: 64px !important;
+}
+
+.etiqueta-icono {
+  font-weight: 700;
+  font-size: 1rem;
 }
 
 .info-tarjeta {
@@ -439,9 +479,10 @@ section[id], main[id] {
   color: var(--color-texto-suave);
 }
 
-/* --- Testimonio y Formulario --- */
+/* --- Testimonio (con Google Font Merriweather) y Formulario --- */
 .cita-abuelo {
-  font-size: 1.4rem;
+  font-family: var(--fuente-destacada);
+  font-size: 1.35rem;
   font-style: italic;
   border-left: 5px solid var(--color-primario);
   padding-left: 1.2rem;
@@ -461,6 +502,32 @@ section[id], main[id] {
 
 .formulario > label {
   font-weight: 700;
+}
+
+.grupo-radio {
+  border: 1px solid var(--color-borde);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.grupo-radio legend {
+  font-weight: 700;
+  padding: 0 0.4rem;
+  font-size: 0.95rem;
+}
+
+.grupo-radio label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.grupo-radio input[type="radio"] {
+  accent-color: var(--color-primario);
 }
 
 input[type="text"],
