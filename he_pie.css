@@ -1,7 +1,7 @@
 /* --- Footer General --- */
 .footer {
   background-color: #0f172a; /* Fondo azul oscuro accesible de buen contraste */
-  color: #f8fafc;
+  color: #ffffff;
   padding: 3rem 1.5rem 2rem;
   font-family: inherit;
   border-top: 4px solid var(--color-primario, #15803d);
@@ -100,3 +100,5 @@
     justify-content: center;
   }
 }
+
+
